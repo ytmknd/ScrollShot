@@ -1,0 +1,33 @@
+{
+  "extName": { "message": "ScrollShot" },
+  "extDescription": { "message": "Save an entire scrolling web page as a single PNG image." },
+  "actionTitle": { "message": "Save full page as image" },
+  "btnSave": { "message": "Save full page as image" },
+  "statusStarting": { "message": "Starting…" },
+  "statusSaved": {
+    "message": "Saved: $FILENAME$",
+    "placeholders": { "filename": { "content": "$1" } }
+  },
+  "statusError": {
+    "message": "Error: $ERROR$",
+    "placeholders": { "error": { "content": "$1" } }
+  },
+  "progressCapturing": {
+    "message": "Capturing… $DONE$ / $TOTAL$ px",
+    "placeholders": { "done": { "content": "$1" }, "total": { "content": "$2" } }
+  },
+  "progressStitching": { "message": "Stitching…" },
+  "errCannotRun": {
+    "message": "Cannot run on this page ($URL$)",
+    "placeholders": { "url": { "content": "$1" } }
+  },
+  "errPageScript": {
+    "message": "In-page script error: $ERROR$",
+    "placeholders": { "error": { "content": "$1" } }
+  },
+  "errTooLong": {
+    "message": "The page is too long ($HEIGHT$ px > $MAX$ px)",
+    "placeholders": { "height": { "content": "$1" }, "max": { "content": "$2" } }
+  },
+  "unknownUrl": { "message": "unknown" }
+}

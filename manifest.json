@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "__MSG_extName__",
+  "default_locale": "en",
+  "version": "1.0.0",
+  "description": "__MSG_extDescription__",
+  "permissions": ["activeTab", "scripting", "downloads"],
+  "action": { "default_popup": "popup.html", "default_title": "__MSG_actionTitle__" },
+  "background": { "service_worker": "background.js" }
+}

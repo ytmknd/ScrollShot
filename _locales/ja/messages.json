@@ -1,0 +1,33 @@
+{
+  "extName": { "message": "ScrollShot" },
+  "extDescription": { "message": "スクロールが必要なWebページ全体を1枚のPNG画像として保存します。" },
+  "actionTitle": { "message": "ページ全体を保存" },
+  "btnSave": { "message": "ページ全体を画像で保存" },
+  "statusStarting": { "message": "開始します…" },
+  "statusSaved": {
+    "message": "保存しました: $FILENAME$",
+    "placeholders": { "filename": { "content": "$1" } }
+  },
+  "statusError": {
+    "message": "エラー: $ERROR$",
+    "placeholders": { "error": { "content": "$1" } }
+  },
+  "progressCapturing": {
+    "message": "撮影中… $DONE$ / $TOTAL$px",
+    "placeholders": { "done": { "content": "$1" }, "total": { "content": "$2" } }
+  },
+  "progressStitching": { "message": "結合中…" },
+  "errCannotRun": {
+    "message": "このページでは実行できません ($URL$)",
+    "placeholders": { "url": { "content": "$1" } }
+  },
+  "errPageScript": {
+    "message": "ページ内スクリプトのエラー: $ERROR$",
+    "placeholders": { "error": { "content": "$1" } }
+  },
+  "errTooLong": {
+    "message": "ページが長すぎます ($HEIGHT$px > $MAX$px)",
+    "placeholders": { "height": { "content": "$1" }, "max": { "content": "$2" } }
+  },
+  "unknownUrl": { "message": "不明" }
+}
